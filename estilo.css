@@ -1,3 +1,15 @@
+body {
+    width: 50%;
+    background-color: beige;
+    margin: 0 auto;
+    text-align: justify;
+    padding: 0 20px;
+}
+
+ul {
+    font-weight: bold;
+}
+
 h1 {
     color: blue;
 }
